@@ -1,2 +1,2 @@
-# irenestara.github.io/my-repo
+# .github.io/my-repo
 repo for my final project
